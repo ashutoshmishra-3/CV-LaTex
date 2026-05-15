@@ -1,5 +1,3 @@
-# CV-LaTex
-Created CV using LaTex
 %-------------------------
 % Resume in Latex
 % Author
@@ -57,6 +55,10 @@ Created CV using LaTex
 }
 
 \urlstyle{same}
+\hypersetup{
+colorlinks=true,
+urlcolor=blue
+}
 
 \raggedright
 \setlength{\tabcolsep}{0in}
@@ -149,9 +151,9 @@ Created CV using LaTex
 \begin{tabularx}{\linewidth}{L r} \\
   \textbf{Ashutosh Mishra} & {\raisebox{0.0\height}{\footnotesize \faPhone}\ +91-9454751887}\\
   {Roll No.: 25155100032} & \href{mailto:\emaila}{\raisebox{0.0\height}{\footnotesize \faEnvelope}\ {ashutoshmishra200320005@gmail.com}}\\
-  {MCA (Master Of Computer Application)}
+  {MCA (Master Of Computer Application)}  &  \href{https://github.com/ashutoshmishra-3}{\raisebox{0.0\height}{\footnotesize \faGithub}\ {GitHub Profile}}\\
   
-\newline  {Chhatrapati Shahu Ji Maharaj University, Kanpur } & \href{https://in.linkedin.com/in/ashutosh-mishra-b41907315}{\raisebox{0.0\height}{\footnotesize \faLinkedin}\ { Click here for LinkedIn profile}}
+{Chhatrapati Shahu Ji Maharaj University, Kanpur } & \href{https://in.linkedin.com/in/ashutosh-mishra-b41907315}{\raisebox{0.0\height}{\footnotesize \faLinkedin}\ { LinkedIn profile}}
 \end{tabularx}
 }
 % \parbox{3.0cm}{%
@@ -163,6 +165,7 @@ Created CV using LaTex
 {Motivated and detail-oriented MCA student with a strong foundation in Python, SQL, and front-end web technologies. Demonstrated problem-solving abilities through hands-on projects and recognized with 5-star badges in Python and SQL on HackerRank. Eager to contribute to dynamic development teams and grow in software engineering, data handling, and full-stack development roles.
 }
 \vspace{-5.5mm}
+\vspace{0.2cm}
 
 
 
@@ -197,7 +200,7 @@ Created CV using LaTex
 \resumeSubHeadingListStart
 
     \resumeProject
-      {Curriculum vitae } %Project Name
+      {Curriculum vitae \href {https://github.com/ashutoshmishra-3/CV-LaTex} {   View Project}}
       {Created this CV using \textbf{LaTeX} for a clean and professional layout.}
 
  %Project Name, Location Name
@@ -210,7 +213,7 @@ Created CV using LaTex
     \vspace{-2mm}
     
     \resumeProject
-      {Research Project} %Project Name
+      {Research Project   \href {https://github.com/ashutoshmishra-3/Research-Project} {   View Project}}
       {Was Your Information Found On Dark Web} %Project Name, Location Name
       {2025} %Event Dates
 
@@ -251,6 +254,28 @@ Created CV using LaTex
 
 
 
+%-----------Research Publication-----------
+\section{\textbf{Research Publication}}
+\vspace{-0.4mm}
+\resumeSubHeadingListStart
+
+\resumePOR
+{AI-Enabled Blockchain for Secure Industrial IoT: Global Trends, Challenges, and Future Directions}
+
+\newline
+{Accepted for Publication} {2026}
+\newline \\
+{Research focused on integrating Artificial Intelligence and Blockchain technologies to enhance security, scalability, and reliability in Industrial IoT environments.}\\
+
+
+\resumeSubHeadingListEnd
+\vspace{-5.5mm}
+
+
+
+
+
+
 %-----------Technical skills-----------------
 \section{\textbf{Technical Skills and Interests}}
  \begin{itemize}[leftmargin=0.05in, label={}]
@@ -260,12 +285,14 @@ Created CV using LaTex
      \textbf{Frameworks}{: Bootstrap, VS Code, MySQL, Git, Jupyter Notebook} \\
      \textbf{Cloud/Databases}{: MySQL, SQLite} \\
      \textbf{Soft Skills}{: Problem Solving, Teamwork, Communication, Time Management} \\
-     \textbf{Coursework}{: Object Oriented Programming, Data Structures & Algorithms, Operating Systems, Database Management Systems, Computer Networks, Artificial Intelligence}\\
+     \textbf{Coursework}{: Object Oriented Programming, Data Structures and Algorithms, Operating Systems, Database Management Systems, Computer Networks, Artificial Intelligence}\\
     }}
  \end{itemize}
  \vspace{-16pt}
 
 
+
+\newpage
 
 
 
@@ -274,18 +301,18 @@ Created CV using LaTex
 \vspace{-0.4mm}
 \resumeSubHeadingListStart
 \resumePOR{5-Star Badge in Python— } % certificate 
-    {HackerRank} %From company 
+    {HackerRank      \href {https://www.hackerrank.com/certificates/iframe/8a980a967967} {   View Certificate}}
     %{2024} %when
 
 \resumePOR{5-Star Badge in SQL— } % certificate 
-    {HackerRank} %From company 
+    {HackerRank         \href {https://www.hackerrank.com/certificates/iframe/83bd7ae1bd41} {   View Certificate}}
     %{2024} %when
 
 \resumeSubHeadingListEnd
 \vspace{-5mm}
 
 
-\newpage
+
 
 %-----------Positions of Responsibility-----------------
 \section{\textbf{Positions of Responsibility}}
